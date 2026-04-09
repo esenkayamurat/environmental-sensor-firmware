@@ -1,0 +1,9 @@
+*.o
+*.d
+borda_env
+race_demo
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
