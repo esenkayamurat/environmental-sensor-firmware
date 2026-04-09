@@ -16,6 +16,7 @@ src/
 ├── ble/       # BLE advertisement simulation
 ├── rtos/      # Producer-Consumer threads (pthread)
 └── main.c
+```
 
 ## Build
 
