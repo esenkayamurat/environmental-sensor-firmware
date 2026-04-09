@@ -6,6 +6,8 @@ filters with a moving median, stores in a circular buffer,
 and broadcasts statistics over BLE every 30 seconds.
 
 ## Project Structure
+
+```text
 src/
 ├── sensors/   # I2C abstraction layer (simulated)
 ├── filter/    # Moving median filter
@@ -14,8 +16,6 @@ src/
 ├── ble/       # BLE advertisement simulation
 ├── rtos/      # Producer-Consumer threads (pthread)
 └── main.c
-report/
-└── report.md
 
 ## Build
 
